@@ -1,0 +1,6 @@
+{
+  "devDependencies": {
+    "eslint": "^9.34.0",
+    "strip-comments": "^2.0.1"
+  }
+}
